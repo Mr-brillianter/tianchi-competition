@@ -1,0 +1,12 @@
+*.pkl
+*.pdf
+*.pyc
+
+__pycache__/
+*.ipynb_checkpoints
+.env
+.DS_Store
+code/eval.py
+docs/
+outputs/
+tmp/
