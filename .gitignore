@@ -11,3 +11,13 @@ docs/
 outputs/
 tmp/
 baselines/experiments/
+
+
+pip install cryptography torch torchvision torchaudio
+
+'information_extraction',
+'find_field_by_task',
+'reverse_field_index',
+
+# 哪个和地址要素解析相关，保留下来
+*.conll
